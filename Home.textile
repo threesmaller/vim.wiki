@@ -30,10 +30,8 @@ defutf8 on
 altscreen on
 shelltitle '$ |bash'
 vbell off
-
 bindkey -k F1 prev
 bindkey -k F2 next
-
 bindkey "^[`" select 0
 bindkey "^[1" select 1
 bindkey "^[2" select 2
@@ -47,11 +45,9 @@ bindkey "^[9" select 9
 bindkey "^[0" select 10
 bindkey "^[-" select 11
 bindkey "^[=" select 12
-
 bindkey -k k7 detach
 bindkey -k k8 kill
 bindkey -k k9 screen
 bindkey -k k; title
-
 bindkey "^[[5~" eval "copy" "stuff ^b"
 bindkey "^[[6~" eval "copy" "stuff ^f"
